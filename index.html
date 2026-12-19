@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10233f"><meta name="description" content="מורה אישי לאנגלית - שיעורים, מילים, דיבור והתקדמות">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>English Coach</title>
+</head>
+<body>
+<header><div class="brand"><div class="logo">E</div><div><b>English Coach</b><small>המורה האישי שלך לאנגלית</small></div></div><span class="level" id="level">A2 · בסיסי</span></header>
+<main>
+<section class="hero"><p class="eyebrow">YOUR ENGLISH JOURNEY</p><h1>שלום! ממשיכים להתקדם 🇺🇸</h1><p>לומדים לדבר באנגלית אמיתית, צעד אחד בכל פעם.</p><div class="stats"><div><b id="learned">0</b><small>מילים שסומנו כידועות</small></div><div><b id="streak">1</b><small>יום תרגול</small></div><div><b id="done">0</b><small>שיעורים שהושלמו</small></div></div></section>
+<nav><button class="tab active" data-tab="lesson">שיעור</button><button class="tab" data-tab="review">חזרה</button><button class="tab" data-tab="speak">דיבור</button><button class="tab" data-tab="progress">התקדמות</button></nav>
+<section id="lesson" class="panel active">
+<div class="section-head"><div><p class="eyebrow">10 WORDS · ONE AT A TIME</p><h2>המילה היומית</h2></div><span class="counter" id="wordCount">1 / 10</span></div>
+<div class="progress"><i id="wordBar"></i></div>
+<article class="word-card"><span class="muted">המילה באנגלית</span><h2 id="englishWord">Usually</h2><div class="pron" id="pron">יוּז'וּאַלִי</div><button class="sound" id="sayWord">🔊 שמע הגייה</button><div id="wordDetails" class="details hidden"><h3 id="hebrewWord">בדרך כלל</h3><p class="muted">דוגמה:</p><p class="example" id="example">I usually wake up early.</p><p id="translation" class="translation">אני בדרך כלל מתעורר מוקדם.</p></div><button class="primary full" id="reveal">גלה פירוש ודוגמה</button><div id="rating" class="rating hidden"><button class="secondary" id="again">צריך חזרה</button><button class="primary" id="know">ידעתי ✓</button></div></article>
+<div class="row between"><button class="secondary" id="prevWord">הקודם</button><button class="secondary" id="nextWord">הבא ←</button></div>
+<p class="tip">💡 אל תמהר. נסה להיזכר בפירוש לפני שאתה מגלה אותו.</p>
+</section>
+<section id="review" class="panel"><p class="eyebrow">ACTIVE RECALL</p><h2>בדיקת זיכרון</h2><p>נסה לתרגם את המילה לפני שאתה מגלה את התשובה.</p><article class="word-card"><h2 id="reviewWord">Probably</h2><button class="sound" id="reviewSound">🔊 שמע</button><button class="primary full" id="reviewReveal">הצג תרגום</button><h3 id="reviewAnswer" class="hidden"></h3><button class="secondary full hidden" id="reviewNext">מילה נוספת</button></article><p id="reviewEmpty" class="tip hidden">עדיין לא סימנת מילים כידועות. סמן מילים בשיעור ואז הן יופיעו כאן.</p></section>
+<section id="speak" class="panel"><p class="eyebrow">REAL-LIFE ENGLISH</p><h2>תרגול שיחה</h2><p>בחר מצב, קרא את השאלה באנגלית ונסה לענות בקול או בכתב. בלי תרגום בהתחלה.</p><div class="chips" id="scenarios"></div><article class="dialog"><span class="muted">THE OTHER PERSON SAYS</span><h2 id="question">How was your morning?</h2><button class="sound" id="sayQuestion">🔊 השמע שאלה</button><label for="answer">התשובה שלך באנגלית</label><textarea id="answer" rows="3" placeholder="Try to answer in English..."></textarea><div class="row"><button class="primary" id="mic">🎙️ דבר באנגלית</button><button class="secondary" id="check">בדוק תשובה</button></div><p id="speechStatus" class="muted small"></p><div id="feedback" class="feedback hidden"></div><button class="secondary full hidden" id="nextQuestion">שאלה הבאה</button></article><p class="tip">הערה: בדיקת התשובה כאן מבוססת על דוגמאות וכללים קבועים, לא על שיחת AI חופשית.</p></section>
+<section id="progress" class="panel"><p class="eyebrow">YOUR PROGRESS</p><h2>ההתקדמות שלך</h2><div class="progress-grid"><div><b id="pKnown">0</b><span>מילים ידועות</span></div><div><b id="pLessons">0</b><span>שיעורים שהושלמו</span></div><div><b id="pAttempts">0</b><span>תרגולי שיחה</span></div></div><h3>היעד הבא: B1</h3><p>כדי להתקדם, חשוב לתרגל הבנת הנשמע, שליפת מילים ובניית משפטים. הדירוג כאן הוא מעקב לימודי בלבד, לא מבחן CEFR רשמי.</p><button class="secondary full" id="reset">איפוס התקדמות</button></section>
+</main><footer>Made for steady progress · English Coach</footer>
+<script src="app.js"></script>
+</body></html>
